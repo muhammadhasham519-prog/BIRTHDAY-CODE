@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Hoorain Fatima Kiani Princess 🎂</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255,255,255,.12),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(255,255,255,.10),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #06152e,
+            #0b3d91,
+            #1976d2
+        );
+
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* Floating particles */
+
+.particle {
+    position: fixed;
+    width: 5px;
+    height: 5px;
+
+    background: rgba(255,255,255,.65);
+
+    border-radius: 50%;
+
+    animation: float 8s infinite ease-in-out;
+
+    pointer-events: none;
+}
+
+@keyframes float {
+
+    0%,100% {
+        transform: translateY(0);
+        opacity: .2;
+    }
+
+    50% {
+        transform: translateY(-80px);
+        opacity: 1;
+    }
+
+}
+
+
+/* Main */
+
+.container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+.screen {
+    width: 100%;
+    max-width: 850px;
+
+    text-align: center;
+}
+
+
+/* Main Heading */
+
+h1 {
+
+    font-size: clamp(
+        2.5rem,
+        7vw,
+        5rem
+    );
+
+    font-weight: normal;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+
+    color: #e8f4ff;
+
+    text-shadow:
+        0 0 25px rgba(100,190,255,.55);
+}
+
+.subtitle {
+
+    color: #c9e5ff;
+
+    font-size: 1.15rem;
+
+    margin-bottom: 45px;
+}
+
+
+/* Cake */
+
+.cake-area {
+
+    height: 330px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-end;
+
+    position: relative;
+}
+
+.cake {
+
+    position: relative;
+
+    width: 310px;
+
+    height: 210px;
+
+    transition: transform 1s;
+}
+
+.cake.cut {
+
+    transform: rotate(-2deg);
+}
+
+
+/* Cake Layers */
+
+.layer {
+
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 300px;
+
+    height: 65px;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            #9ed8ff,
+            #348bd4
+        );
+
+    border: 3px solid #d9f1ff;
+
+    box-shadow:
+        0 8px 0 rgba(0,0,0,.12),
+        0 15px 25px rgba(0,0,0,.25);
+}
+
+.layer.bottom {
+    bottom: 0;
+}
+
+.layer.middle {
+
+    bottom: 55px;
+
+    width: 275px;
+}
+
+.layer.top {
+
+    bottom: 110px;
+
+    width: 250px;
+}
+
+
+/* Cream */
+
+.cream {
+
+    position: absolute;
+
+    width: 250px;
+
+    height: 35px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    bottom: 105px;
+
+    background: #f4fbff;
+
+    border-radius: 50%;
+
+    z-index: 5;
+}
+
+.cream::before,
+.cream::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 30px;
+
+    height: 35px;
+
+    background: #f4fbff;
+
+    border-radius: 50%;
+}
+
+.cream::before {
+
+    left: 35px;
+}
+
+.cream::after {
+
+    right: 35px;
+}
+
+
+/* Candles */
+
+.candles {
+
+    position: absolute;
+
+    z-index: 10;
+
+    bottom: 140px;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 35px;
+}
+
+.candle {
+
+    width: 17px;
+
+    height: 70px;
+
+    border-radius: 5px;
+
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #fff,
+            #fff 8px,
+            #64b5f6 8px,
+            #64b5f6 16px
+        );
+
+    position: relative;
+}
+
+
+/* Flame */
+
+.flame {
+
+    position: absolute;
+
+    width: 20px;
+
+    height: 30px;
+
+    background: #ffd45c;
+
+    border-radius:
+        50%
+        50%
+        50%
+        0;
+
+    transform: rotate(-45deg);
+
+    left: -2px;
+
+    top: -28px;
+
+    box-shadow:
+        0 0 18px #ffd45c;
+
+    animation:
+        flame .5s infinite alternate;
+}
+
+@keyframes flame {
+
+    from {
+
+        transform:
+            rotate(-45deg)
+            scale(1);
+    }
+
+    to {
+
+        transform:
+            rotate(-43deg)
+            scale(1.15);
+    }
+}
+
+.flame.off {
+
+    opacity: 0;
+
+    transform: scale(0);
+
+    transition: .5s;
+}
+
+
+/* Cake Decoration */
+
+.cherry {
+
+    position: absolute;
+
+    width: 17px;
+
+    height: 17px;
+
+    border-radius: 50%;
+
+    background: #1769aa;
+
+    bottom: 145px;
+
+    z-index: 8;
+}
+
+.cherry.one {
+    left: 90px;
+}
+
+.cherry.two {
+    right: 90px;
+}
+
+
+/* Cake Slice */
+
+.cake-slice {
+
+    position: absolute;
+
+    width: 95px;
+
+    height: 65px;
+
+    background: #6fbfff;
+
+    right: -35px;
+
+    bottom: 3px;
+
+    border-radius:
+        5px
+        15px
+        15px
+        5px;
+
+    opacity: 0;
+
+    transform: translateX(0);
+
+    transition: 1s;
+}
+
+.cake.cut .cake-slice {
+
+    opacity: 1;
+
+    transform:
+        translateX(100px)
+        rotate(8deg);
+}
+
+
+/* Buttons */
+
+.buttons {
+
+    margin-top: 35px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+button {
+
+    border: none;
+
+    padding:
+        14px
+        27px;
+
+    border-radius: 50px;
+
+    font-size: 1rem;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    color: #073b73;
+
+    background: #dff3ff;
+
+    box-shadow:
+        0 7px 20px rgba(0,0,0,.25);
+
+    transition: .3s;
+}
+
+button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.35);
+}
+
+button:disabled {
+
+    opacity: .45;
+
+    cursor: not-allowed;
+}
+
+
+/* Birthday Message */
+
+.birthday-message {
+
+    display: none;
+
+    margin-top: 35px;
+
+    font-size:
+        clamp(
+            1.8rem,
+            5vw,
+            3.2rem
+        );
+
+    color: #e5f6ff;
+
+    text-shadow:
+        0 0 20px rgba(110,200,255,.8);
+
+    animation:
+        birthdayReveal
+        1.5s ease forwards;
+
+    font-weight: bold;
+}
+
+@keyframes birthdayReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(.7)
+            translateY(30px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+    }
+}
+
+
+/* Letter */
+
+.letter-section {
+
+    display: none;
+
+    margin-top: 50px;
+
+    animation:
+        revealLetter
+        1.5s ease forwards;
+}
+
+@keyframes revealLetter {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(70px)
+            scale(.92);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* Envelope */
+
+.envelope {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+    animation:
+        envelope
+        1.5s infinite alternate;
+}
+
+@keyframes envelope {
+
+    from {
+
+        transform:
+            translateY(0);
+    }
+
+    to {
+
+        transform:
+            translateY(-8px);
+    }
+}
+
+
+/* Letter Card */
+
+.letter {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    padding:
+        45px
+        40px;
+
+    background:
+        linear-gradient(
+            rgba(255,255,255,.96),
+            rgba(240,249,255,.96)
+        );
+
+    color: #18344f;
+
+    border-radius: 12px;
+
+    box-shadow:
+
+        0 25px 60px
+        rgba(0,0,0,.35),
+
+        inset 0 0 30px
+        rgba(70,160,220,.12);
+
+    text-align: left;
+
+    position: relative;
+
+    border:
+        1px solid
+        rgba(255,255,255,.8);
+}
+
+.letter::before {
+
+    content: "♥";
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 20px;
+
+    color: #2688d9;
+
+    font-size: 25px;
+}
+
+
+/* Letter Header */
+
+.letter h2 {
+
+    text-align: center;
+
+    color: #1769aa;
+
+    font-weight: normal;
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+}
+
+
+/* Letter Text */
+
+.letter p {
+
+    font-size: 1.08rem;
+
+    line-height: 1.9;
+
+    margin-bottom: 17px;
+}
+
+
+/* Signature */
+
+.signature {
+
+    text-align: right;
+
+    margin-top: 25px;
+
+    color: #1769aa;
+
+    font-style: italic;
+
+    font-size: 1.15rem;
+}
+
+
+/* Confetti */
+
+.confetti {
+
+    position: fixed;
+
+    top: -20px;
+
+    width: 9px;
+
+    height: 15px;
+
+    animation:
+        fall
+        3s linear forwards;
+
+    z-index: 100;
+}
+
+@keyframes fall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .cake {
+
+        transform: scale(.78);
+    }
+
+    .cake.cut {
+
+        transform:
+            scale(.78)
+            rotate(-2deg);
+    }
+
+    .cake-area {
+
+        height: 270px;
+    }
+
+    .letter {
+
+        padding:
+            30px
+            23px;
+    }
+
+    .letter p {
+
+        font-size: 1rem;
+
+        line-height: 1.75;
+    }
+
+    .subtitle {
+
+        font-size: 1rem;
+    }
+
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- Floating Stars -->
+
+<div
+    class="particle"
+    style="
+        left:10%;
+        top:20%;
+        animation-delay:0s;
+    ">
+</div>
+
+<div
+    class="particle"
+    style="
+        left:25%;
+        top:70%;
+        animation-delay:2s;
+    ">
+</div>
+
+<div
+    class="particle"
+    style="
+        left:75%;
+        top:25%;
+        animation-delay:1s;
+    ">
+</div>
+
+<div
+    class="particle"
+    style="
+        left:90%;
+        top:65%;
+        animation-delay:3s;
+    ">
+</div>
+
+<div
+    class="particle"
+    style="
+        left:55%;
+        top:10%;
+        animation-delay:4s;
+    ">
+</div>
+
+
+<div class="container">
+
+<div class="screen">
+
+
+<!-- Main Birthday Heading -->
+
+<h1>
+    Happy Birthday,
+    Hoorain Fatima Kiani Princess ✨
+</h1>
+
+
+<div class="subtitle">
+
+    A little celebration made especially for you
+
+</div>
+
+
+<!-- Cake -->
+
+<div class="cake-area">
+
+<div class="cake" id="cake">
+
+
+<!-- Candles -->
+
+<div class="candles">
+
+<div class="candle">
+    <div class="flame"></div>
+</div>
+
+<div class="candle">
+    <div class="flame"></div>
+</div>
+
+<div class="candle">
+    <div class="flame"></div>
+</div>
+
+<div class="candle">
+    <div class="flame"></div>
+</div>
+
+<div class="candle">
+    <div class="flame"></div>
+</div>
+
+</div>
+
+
+<!-- Cream -->
+
+<div class="cream"></div>
+
+
+<!-- Cake Layers -->
+
+<div class="layer top"></div>
+
+<div class="layer middle"></div>
+
+<div class="layer bottom"></div>
+
+
+<!-- Decoration -->
+
+<div class="cherry one"></div>
+
+<div class="cherry two"></div>
+
+
+<!-- Slice -->
+
+<div class="cake-slice"></div>
+
+
+</div>
+
+</div>
+
+
+<!-- Buttons -->
+
+<div class="buttons">
+
+
+<button
+    id="blowBtn"
+    onclick="blowCandles()">
+
+    💨 Blow the Candles
+
+</button>
+
+
+<button
+    id="cutBtn"
+    onclick="cutCake()"
+    disabled>
+
+    🔪 Cut the Cake
+
+</button>
+
+
+</div>
+
+
+<!-- Birthday Message -->
+
+<div
+    class="birthday-message"
+    id="birthdayMessage">
+
+    15. Doğum Günün Kutlu Olsun!
+
+</div>
+
+
+<!-- Birthday Letter -->
+
+<div
+    class="letter-section"
+    id="letterSection">
+
+
+<div class="envelope">
+
+    💌
+
+</div>
+
+
+<div class="letter">
+
+
+<h2>
+
+    Happy Birthday Hoorain Pani Walay Can
+
+</h2>
+
+
+<p>
+
+    Dear Hoorain Fatima Kiani Princess,
+
+</p>
+
+
+<p>
+
+    On your special day, I just want to wish you a very
+    <strong>Happy Birthday</strong>.
+    May this beautiful new chapter of your life bring you
+    countless reasons to smile, wonderful memories to cherish,
+    and opportunities that bring you closer to everything
+    you dream of.
+
+</p>
+
+
+<p>
+
+    You deserve happiness, respect, peace, and all the good
+    things life has to offer. May you always have the courage
+    to follow your heart, the strength to overcome difficult
+    moments, and the wisdom to appreciate all the beautiful
+    moments life gives you.
+
+</p>
+
+
+<p>
+
+    I hope the coming year brings you closer to your goals
+    and fills your days with happiness, laughter, success,
+    and beautiful memories that stay with you forever.
+
+</p>
+
+
+<p>
+
+    Always keep smiling and keep believing in yourself.
+    Never forget how special and valuable you are.
+    May you continue to grow into an even more wonderful
+    person and may every birthday ahead be more beautiful
+    than the one before it.
+
+</p>
+
+
+<p>
+
+    Once again, wishing you a very happy 15th birthday,
+    Hoorain. May Allah bless your life with happiness,
+    success, peace, and countless beautiful moments.
+    May all your good wishes and dreams come true.
+    Ameen. 🤍
+
+</p>
+
+
+<!-- Final Signature -->
+
+<div class="signature">
+
+    From Lala 🌸
+
+</div>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<script>
+
+
+/* Blow Candles */
+
+function blowCandles() {
+
+    const flames =
+        document.querySelectorAll(".flame");
+
+
+    flames.forEach(
+        (flame, index) => {
+
+            setTimeout(
+                () => {
+
+                    flame.classList.add("off");
+
+                },
+                index * 150
+            );
+
+        }
+    );
+
+
+    document.getElementById(
+        "blowBtn"
+    ).disabled = true;
+
+
+    document.getElementById(
+        "cutBtn"
+    ).disabled = false;
+
+
+    createConfetti();
+
+}
+
+
+/* Cut Cake */
+
+function cutCake() {
+
+    const cake =
+        document.getElementById("cake");
+
+
+    cake.classList.add("cut");
+
+
+    document.getElementById(
+        "cutBtn"
+    ).disabled = true;
+
+
+    /* Show Birthday Message */
+
+    setTimeout(
+        () => {
+
+            document.getElementById(
+                "birthdayMessage"
+            ).style.display = "block";
+
+        },
+        700
+    );
+
+
+    /* Reveal Letter */
+
+    setTimeout(
+        () => {
+
+            document.getElementById(
+                "letterSection"
+            ).style.display = "block";
+
+
+            document.getElementById(
+                "letterSection"
+            ).scrollIntoView({
+
+                behavior: "smooth",
+
+                block: "start"
+
+            });
+
+
+            createConfetti();
+
+        },
+        1500
+    );
+
+}
+
+
+/* Confetti */
+
+function createConfetti() {
+
+    const symbols = [
+        "✦",
+        "✧",
+        "♥",
+        "◆",
+        "●"
+    ];
+
+
+    for (
+        let i = 0;
+        i < 70;
+        i++
+    ) {
+
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.className =
+            "confetti";
+
+
+        piece.innerHTML =
+            symbols[
+                Math.floor(
+                    Math.random()
+                    * symbols.length
+                )
+            ];
+
+
+        piece.style.left =
+            Math.random() * 100
+            + "vw";
+
+
+        piece.style.fontSize =
+            (
+                Math.random() * 12
+                + 8
+            )
+            + "px";
+
+
+        piece.style.animationDuration =
+            (
+                Math.random() * 2
+                + 2
+            )
+            + "s";
+
+
+        piece.style.animationDelay =
+            Math.random() * .7
+            + "s";
+
+
+        document.body.appendChild(
+            piece
+        );
+
+
+        setTimeout(
+            () => {
+
+                piece.remove();
+
+            },
+            4000
+        );
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
